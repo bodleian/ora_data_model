@@ -82,7 +82,7 @@ EXAMPLE OF BAD PRACTICE (JSON)
 
 ```
     "abstract": "This is an abstract",
-    "alternative_title": "",  # Bad beause this should be none
+    "alternative_title": "",  # Bad because this should be none
     "keyword": [""], # Bad because this should be an empty array
     "binary_files": [{  # Bad because object is empty
         "file_admin_access_condition_at_deposit": "",
@@ -105,9 +105,6 @@ EXAMPLE OF BAD PRACTICE (JSON)
         "file_size": "",
         "file_version": ""    
     }],
-    "related_items": [{
-        "related_item_url": "http://example.com"  # Bad because keys are not set
-    }], 
 ```
 
 EXAMPLE OF GOOD PRACTICE (Python)
@@ -126,7 +123,7 @@ The handling for an unset value is dependent on the environment.
 - In code, it can be expressed as the value of the language primitive for null values: e.g. `None` (python), `Nil` (Ruby), `null` (Javascript)
 - In XML serialisation it should not be expressed at all - i.e. in XML the value will not be present, rather than <mods:identifier type="isbn10"/>
 - In Solr, the key should not be set
-- In JSON serialisation, the key should nto be set
+- In JSON serialisation, the key should not be set
 
 ### Where a list is empty
 
@@ -153,7 +150,7 @@ The property binary_files__file_path, if used, should point to a binary file loc
 - If precision needs to be added to a date field, the earliest legitimate value will be used e.g 1978-01-01 for day level precision for the year 1978
 
 ### Date/time values ("datestamps")
-- Datestamps shall be stroed and serialized as ISO formated UTF8 strings, "YYYY-MM-DDTHH:MM:SSZ"
+- Datestamps shall be stored and serialized as ISO formated UTF8 strings, "YYYY-MM-DDTHH:MM:SSZ"
 - The data model spreadsheet shall indicate when a field is a date/time, the level of required precision (e.g hour, minute), and any default values
 - Specific implementations, e.g. Solr, may choose to add additional precision where this is necessary for storage
 - Datestamps shall be timezoned to GMT, values shall be converted where necessary to their GMT equivalents
@@ -183,7 +180,7 @@ Specific rules
 - `language` shall be stored and serialized as a string, which equate to the language name value in ISO 639-2 or 639-3, e.g. "English", "French, Old (842–ca. 1400)"
 - `subjects` shall be FAST subject headings stored and serialized as a string
 -- Validation of FAST subjects is a post migration task
-- Affiliation values (`contributors__department`, `contributors__division`, `contributors__research_group`, `contributors__sub_division`, `contributors__sub_unit`, `contributors__oxford_college`) shall be derived from BizTalk
+- Affiliation values (`contributors__department`, `contributors__division`, `contributors__research_group`, `contributors__sub_department`, `contributors__sub_unit`, `contributors__oxford_college`) shall be derived from BizTalk
 -- Affiliation values shall use the BizTalk UPPER CASE format, e.g. "CONTINUING EDUCATION"
 -- College affiliations (`contributors__oxford_college`) shall use the BizTalk short form, e.g. "QUEENS" not "THE QUEEN'S COLLEGE"
 
@@ -214,10 +211,12 @@ data_model_to_hyrax_class_mappings = {
     "Internet publication" => "InternetPublication",
     "Journal article" => "JournalArticle",
     "Patent" => "Patent",
+    "Preprint" => "Preprint",
     "Physical object" => "PhysicalObject",
-    "Record" => "UniversalTestObject",  # TODO: create Record work type (post Go-Live)   
+    "Record" => "Record",   
     "Report" => "Report",
     "Thesis" => "Thesis",
+    "Universal test object" => "UniversalTestObject",
     "Working paper" => "WorkingPaper"
 }
 

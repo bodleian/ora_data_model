@@ -567,7 +567,7 @@
                     <ora:accessConditionAtDeposit>yes</ora:accessConditionAtDeposit>
                     <ora:fileAndRecordDoNotMatch>no</ora:fileAndRecordDoNotMatch>
                     <symp:hasPublicUrl>https://ora.ox.ac.uk/objects/uuid:12345678-1234-1234-1234-12345678abcd?download=filename1.txt</symp:hasPublicUrl>
-                    <!-- binary_files__file_admin_hyrax_filesest_identifier is a computed field, generated only when reading/exporting an object's metadata from Hyrax -->
+                    <!-- binary_files__file_admin_hyrax_fileset_identifier is a computed field, generated only when reading/exporting an object's metadata from Hyrax -->
                     <ora:filesetId>9k41zd50j</ora:filesetId>
                 </ora:repository_file>
                 <!-- /BINARY FILE METADATA -->
@@ -602,7 +602,7 @@
                     <ora:accessConditionAtDeposit>yes</ora:accessConditionAtDeposit>
                     <ora:fileAndRecordDoNotMatch>no</ora:fileAndRecordDoNotMatch>
                     <dc:relation type="isFormatOf">s32553325</dc:relation>
-                    <!-- binary_files__file_admin_hyrax_filesest_identifier is a computed field, generated only when reading/exporting an object's metadata from Hyrax -->
+                    <!-- binary_files__file_admin_hyrax_fileset_identifier is a computed field, generated only when reading/exporting an object's metadata from Hyrax -->
                     <ora:filesetId>5b8fzd66r</ora:filesetId>
                 </ora:repository_file>
                 <!-- /BINARY FILE METADATA -->
