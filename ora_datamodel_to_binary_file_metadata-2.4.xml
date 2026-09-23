@@ -10,6 +10,7 @@
     xmlns:ali="http://www.niso.org/schemas/ali/1.0/"
     xmlns:mods="http://www.loc.gov/mods/v3">
     <dc:title>field:binary_files__file_name</dc:title>
+    <ora:originalFilename>field:binary_files__file_original_filename</ora:originalFilename>
     <dc:format>field:binary_files__file_format</dc:format>
     <dcterms:extent>field:binary_files__file_size</dcterms:extent>
     <dcterms:hasVersion>field:binary_files__file_version</dcterms:hasVersion>
@@ -32,6 +33,6 @@
     <ora:accessConditionAtDeposit>field:binary_files__file_admin_access_condition_at_deposit</ora:accessConditionAtDeposit>
     <ora:fileAndRecordDoNotMatch>field:binary_files__file_admin_file_and_record_do_not_match</ora:fileAndRecordDoNotMatch>
     <symp:hasPublicUrl>field:binary_files__file_public_url</symp:hasPublicUrl>
-    <!-- binary_files__file_admin_hyrax_filesest_identifier is a computed field, generated only when reading/exporting an object's metadata from Hyrax -->
-    <ora:filesetId>field:binary_files__file_admin_hyrax_filesest_identifier</ora:filesetId>
+    <!-- binary_files__file_admin_hyrax_fileset_identifier is a computed field, generated only when reading/exporting an object's metadata from Hyrax -->
+    <ora:filesetId>field:binary_files__file_admin_hyrax_fileset_identifier</ora:filesetId>
 </ora:repository_file>

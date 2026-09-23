@@ -19,6 +19,13 @@
     
     CHANGELOG
     =========
+    23/09/2026: Datamodel 2.4.9
+    - Added binary_files__file_original_filename: preserves the depositor's true original filename
+      as metadata, distinct from binary_files__file_name (which may be a sanitized/safe-for-storage
+      value on the Hyrax side)
+    10/08/2026: Datamodel 2.4.8
+    - Added "Preprint" and "Record" to data_model_to_hyrax_class_mappings (data_model_conventions-2.4.md);
+      "Record" now maps to a real Record work type rather than the UniversalTestObject placeholder
     12/02/2026: Datamodel 2.4.7 (version number due to bad tag in 2.4.6)
     - journal_oa_status
     16/06/2025: Datamodel 2.4.5
@@ -619,6 +626,7 @@
                     xmlns:symp="http://symplectic/symplectic-elements:def/model#"
                     xmlns:ali="http://www.niso.org/schemas/ali/1.0/">
                     <dc:title>field:binary_files__file_name</dc:title>
+                    <ora:originalFilename>field:binary_files__file_original_filename</ora:originalFilename>
                     <dc:format>field:binary_files__file_format</dc:format>
                     <dcterms:extent>field:binary_files__file_size</dcterms:extent>
                     <dcterms:hasVersion>field:binary_files__file_version</dcterms:hasVersion>
@@ -641,8 +649,8 @@
                     <ora:accessConditionAtDeposit>field:binary_files__file_admin_access_condition_at_deposit</ora:accessConditionAtDeposit>
                     <ora:fileAndRecordDoNotMatch>field:binary_files__file_admin_file_and_record_do_not_match</ora:fileAndRecordDoNotMatch>
                     <symp:hasPublicUrl>field:binary_files__file_public_url</symp:hasPublicUrl>
-                    <!-- binary_files__file_admin_hyrax_filesest_identifier is a computed field, generated only when reading/exporting an object's metadata from Hyrax -->
-                    <ora:filesetId>field:binary_files__file_admin_hyrax_filesest_identifier</ora:filesetId>
+                    <!-- binary_files__file_admin_hyrax_fileset_identifier is a computed field, generated only when reading/exporting an object's metadata from Hyrax -->
+                    <ora:filesetId>field:binary_files__file_admin_hyrax_fileset_identifier</ora:filesetId>
                 </ora:repository_file>
                 <!-- /BINARY FILE METADATA -->
             </mets:xmlData>

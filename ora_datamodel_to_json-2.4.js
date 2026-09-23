@@ -41,6 +41,7 @@
             "file_made_available_date": "",
             "file_name": "",
             "file_order": "",
+            "file_original_filename": "",
             "file_path": "",
             "file_public_url": "",
             "file_rioxx_file_version": "",
@@ -81,6 +82,7 @@ ORA_Data_Model_Object = {
         "file_made_available_date": "",
         "file_name": "",
         "file_order": "",
+        "file_original_filename": "",
         "file_path": "",
         "file_public_url": "",
         "file_requestable": "",
@@ -149,7 +151,6 @@ ORA_Data_Model_Object = {
     "record_version": "",
     "related_items": [{
         "related_item_citation_text": "",
-        "related_item_statement": "",
         "related_item_title": "",
         "related_item_url": "",
         "related_data_location": "",
