@@ -10,6 +10,7 @@
     xmlns:ali="http://www.niso.org/schemas/ali/1.0/"
     xmlns:mods="http://www.loc.gov/mods/v3">
     <dc:title>field:binary_files__file_name</dc:title>
+    <ora:originalFilename>field:binary_files__file_original_filename</ora:originalFilename>
     <dc:format>field:binary_files__file_format</dc:format>
     <dcterms:extent>field:binary_files__file_size</dcterms:extent>
     <dcterms:hasVersion>field:binary_files__file_version</dcterms:hasVersion>

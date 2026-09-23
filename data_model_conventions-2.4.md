@@ -98,6 +98,7 @@ EXAMPLE OF BAD PRACTICE (JSON)
         "file_made_available_date": "",
         "file_name": "",
         "file_order": "",
+        "file_original_filename": "",
         "file_path": "",
         "file_public_url": "",
         "file_rioxx_file_version": "",
