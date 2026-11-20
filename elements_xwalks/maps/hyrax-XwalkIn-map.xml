@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <xwalkin:consolidated-maps xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:foxml="info:fedora/fedora-system:def/foxml#" xmlns:mods="http://www.loc.gov/mods/v3" xmlns:ora="http://ora.ox.ac.uk/terms/" xmlns:ora_admin="http://ora.ox.ac.uk/vocabs/admin" xmlns:ora_dataset="https://ora.ox.ac.uk/vocabs/dataset" xmlns:ora_open_access_admin="http://ora.ox.ac.uk/vocabs/open_access_admin" xmlns:ora_patent="https://ora.ox.ac.uk/vocabs/patent" xmlns:oxds="http://vocab.ox.ac.uk/dataset/schema#" xmlns:rioxxterms="http://www.rioxx.net/schema/v2.0/rioxx/" xmlns:symp="http://symplectic/symplectic-elements:def/model#" xmlns:uketd_dc="http://naca.central.cranfield.ac.uk/ethos-oai/2.0/" xmlns:uketdterms="http://naca.central.cranfield.ac.uk/ethos-oai/terms/" xmlns:xwalk="http://www.symplectic.co.uk/elements/xwalkcommon" xmlns:xwalkin="http://www.symplectic.co.uk/elements/xwalkin">
   <!--Changelog
-
+09/10/26: Add new Record work type
 28/04/25: Added harvest record_content_source to report where harvested from pubs router etc
 01/07/25: Re added Harvest tombstoned as 'Private (Withdrawn)'
 01/07/25: Commented out section of <xwalk:field-mapping to="c-related"> as per Digital Science fix for CompoundString error
@@ -1238,6 +1238,12 @@
         <xwalk:condition argument-field="/*/mods:genre[@type='type_of_work']" operator="equals" select-using="xpath">Universal Test Object</xwalk:condition>
         <xwalk:result>
           <xwalkin:object-type-selection category="publication" field-map="default-map" object-type="c-journal-article-cloned" />
+        </xwalk:result>
+      </xwalk:when>
+      <xwalk:when>
+        <xwalk:condition argument-field="/*/mods:genre[@type='type_of_work']" operator="equals" select-using="xpath">Record</xwalk:condition>
+        <xwalk:result>
+          <xwalkin:object-type-selection category="publication" field-map="default-map" object-type="other" />
         </xwalk:result>
       </xwalk:when>
       <!-- END OF ORA PERFORMANCE AND SUBTYPES-->
