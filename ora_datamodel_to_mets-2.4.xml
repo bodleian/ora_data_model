@@ -19,6 +19,9 @@
     
     CHANGELOG
     =========
+    01/12/2026: Datamodel 2.4.11
+    - record_first_reviewed_time
+    - record_subsequent_review_time
     23/09/2026: Datamodel 2.4.9
     - Added binary_files__file_original_filename: preserves the depositor's true original filename
       as metadata, distinct from binary_files__file_name (which may be a sanitized/safe-for-storage
@@ -705,6 +708,7 @@
                                <ora_admin:depositor_contacted>field:depositor_contacted</ora_admin:depositor_contacted>
                                <ora_admin:depositor_contact_email_template>field:depositor_contact_email_template</ora_admin:depositor_contact_email_template>
                                <ora_admin:record_first_reviewed_by>field:record_first_reviewed_by</ora_admin:record_first_reviewed_by>
+                               <ora_admin:record_first_reviewed_time>field:record_first_reviewed_time</ora_admin:record_first_reviewed_time>
                                <ora_admin:incorrect_version_deposited>field:admin_incorrect_version_deposited</ora_admin:incorrect_version_deposited>
                                <ora_admin:record_check_back_date>field:record_check_back_date</ora_admin:record_check_back_date>
                                <ora_admin:record_deposit_date>field:record_deposit_date</ora_admin:record_deposit_date>
@@ -714,6 +718,7 @@
                                <ora_admin:record_review_status_other>field:record_review_status_other</ora_admin:record_review_status_other>
                                <ora_admin:record_should_automatically_update>field:record_should_automatically_update</ora_admin:record_should_automatically_update>
                                <ora_admin:record_review_priority>field:record_review_priority</ora_admin:record_review_priority>
+                               <ora_admin:record_subsequent_review_time>field:record_subsequent_review_time</ora_admin:record_subsequent_review_time>
                                <ora_admin:record_version>field:record_version</ora_admin:record_version>
                                <ora_admin:rights_third_party_copyright_material>field:rights_third_party_copyright_material</ora_admin:rights_third_party_copyright_material>
                                <ora_admin:rights_third_party_copyright_permission_received>field:rights_third_party_copyright_permission_received</ora_admin:rights_third_party_copyright_permission_received>

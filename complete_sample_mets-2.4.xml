@@ -659,6 +659,7 @@
                                <ora_admin:depositor_contacted>yes</ora_admin:depositor_contacted>
                                <ora_admin:depositor_contact_email_template>Template identifier 1</ora_admin:depositor_contact_email_template>
                                <ora_admin:record_first_reviewed_by>lina0911</ora_admin:record_first_reviewed_by>
+                               <ora_admin:record_first_reviewed_time>0.5</ora_admin:record_first_reviewed_time>
                                <ora_admin:incorrect_version_deposited>no</ora_admin:incorrect_version_deposited>
                                <ora_admin:record_check_back_date>2019-06-02</ora_admin:record_check_back_date>
                                <ora_admin:record_deposit_date>2019-06-01</ora_admin:record_deposit_date>
@@ -668,6 +669,7 @@
                                <ora_admin:record_review_status_other>Record review status free text field</ora_admin:record_review_status_other>
                                <ora_admin:record_should_automatically_update>yes</ora_admin:record_should_automatically_update>
                                <ora_admin:record_review_priority>2</ora_admin:record_review_priority>
+                               <ora_admin:record_subsequent_review_time>1.2</ora_admin:record_subsequent_review_time>
                                <ora_admin:record_version>1thir</ora_admin:record_version>
                                <ora_admin:rights_third_party_copyright_material>yes</ora_admin:rights_third_party_copyright_material>
                                <ora_admin:rights_third_party_copyright_permission_received>yes</ora_admin:rights_third_party_copyright_permission_received>
