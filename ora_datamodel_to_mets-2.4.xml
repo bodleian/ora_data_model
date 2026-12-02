@@ -22,6 +22,10 @@
     01/12/2026: Datamodel 2.4.11
     - record_first_reviewed_time
     - record_subsequent_review_time
+    - Fixed two typos found while auditing the willow_sword SWORD crosswalk against this file:
+      related_items__relatated_data_location -> related_items__related_data_location (also its
+      displayLabel); data_coverage_temporal_start/end -> ..._start_date/_end_date, matching the
+      sibling data_collection_start_date/end_date naming already used two lines above
     23/09/2026: Datamodel 2.4.9
     - Added binary_files__file_original_filename: preserves the depositor's true original filename
       as metadata, distinct from binary_files__file_name (which may be a sanitized/safe-for-storage
@@ -291,7 +295,7 @@
                         </mods:titleInfo>
                         <mods:location><mods:url>field:related_items__related_item_url</mods:url></mods:location>
                         <mods:note displayLabel="related_item_citation_text">field:related_items__related_item_citation_text</mods:note>
-                        <mods:note displayLabel="relatated_data_location">field:related_items__relatated_data_location</mods:note>
+                        <mods:note displayLabel="related_data_location">field:related_items__related_data_location</mods:note>
                         <mods:note displayLabel="related_item_type_of_relationship">field:related_items__related_item_type_of_relationship</mods:note>
                         <mods:note displayLabel="related_item_ora_record_identifier">field:related_items__related_item_ora_record_identifier</mods:note>
                     </mods:relatedItem>
@@ -493,8 +497,8 @@
                             <mods:dateOther point="start" type="data_collection">field:data_collection_start_date</mods:dateOther>
                             <mods:dateOther point="end" type="data_collection">field:data_collection_end_date</mods:dateOther>
                             <dcterms:spatial>field:data_coverage_spatial</dcterms:spatial>
-                            <mods:dateOther point="start" type="data_coverage">field:data_coverage_temporal_start</mods:dateOther>
-                            <mods:dateOther point="end" type="data_coverage">field:data_coverage_temporal_end</mods:dateOther>
+                            <mods:dateOther point="start" type="data_coverage">field:data_coverage_temporal_start_date</mods:dateOther>
+                            <mods:dateOther point="end" type="data_coverage">field:data_coverage_temporal_end_date</mods:dateOther>
                             <dc:type>field:data_format</dc:type>
                             <ora_dataset:digital_storage_location>field:data_digital_storage_location</ora_dataset:digital_storage_location>
                             <dcterms:extent>field:data_digital_total_file_size</dcterms:extent>
