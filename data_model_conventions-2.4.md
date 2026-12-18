@@ -184,6 +184,7 @@ Specific rules
 - Affiliation values (`contributors__department`, `contributors__division`, `contributors__research_group`, `contributors__sub_department`, `contributors__sub_unit`, `contributors__oxford_college`) shall be derived from BizTalk
 -- Affiliation values shall use the BizTalk UPPER CASE format, e.g. "CONTINUING EDUCATION"
 -- College affiliations (`contributors__oxford_college`) shall use the BizTalk short form, e.g. "QUEENS" not "THE QUEEN'S COLLEGE"
+- `record_first_reviewed_time` and `record_subsequent_review_time` are tokenised values from the "review_times" authority - a decimal number of hours spent reviewing, stored as a string, e.g. "0.5" (30 minutes); not a timestamp
 
 ### URIs
 - URIs shall be stored and serialized as strings
