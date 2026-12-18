@@ -197,11 +197,16 @@ ORA_Data_Model_Object = {
     "record_embargo_release_method": "",
     "record_embargo_status": "",
     "record_first_reviewed_by": "",
+    // Tokenised value from the "review_times" authority - a decimal number of hours spent
+    // reviewing, as a string (e.g. "0.5" = 30 minutes), not a timestamp
+    "record_first_reviewed_time": "",
     "record_ora_deposit_licence": "",
     "record_requires_review": "",
     "record_review_status": "",
     "record_should_automatically_update": "",
     "record_review_priority": "",
+    // Tokenised value from the "review_times" authority, same format as record_first_reviewed_time
+    "record_subsequent_review_time": "",
     "rights_third_party_copyright_permission_received": "",
     "rt_ticket_number": [""],
     "thesis_archive_version_complete": "",
